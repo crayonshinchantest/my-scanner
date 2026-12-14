@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-14T01:34:17",
+  "updated": "2026-12-14T15:00:10",
   "jobs": [
     {
       "url": "https://in.linkedin.com/jobs/view/business-analyst-iii-%E2%80%93-sap-sd-logistics-execution-at-thermo-fisher-scientific-4488927577",
@@ -87,7 +87,7 @@
       "company": "PwC India",
       "location": "Mumbai, Maharashtra, India",
       "source": "LinkedIn",
-      "posted": "2026-11-23",
+      "posted": "2026-12-14",
       "score": 100,
       "experience_req": "2+ yrs",
       "exp_years": 2,
@@ -4048,6 +4048,85 @@
       "first_seen": "2026-12-14"
     },
     {
+      "url": "https://in.linkedin.com/jobs/view/associate-data-analyst-at-gartner-4493536744",
+      "title": "Associate Data Analyst",
+      "company": "Gartner",
+      "location": "Gurgaon, Haryana, India",
+      "source": "LinkedIn",
+      "posted": "2026-12-14",
+      "score": 100,
+      "experience_req": "1+ yrs",
+      "exp_years": 1,
+      "tier": "Other",
+      "target_priority": "Medium",
+      "resume": "Solutions / Data Analyst (McKinsey AI Solutions style)",
+      "resume_path": "resumes/Ajinkya_Kolhe_McKinsey_AI_Solutions_Analyst.pdf",
+      "matched": [
+        "transformation",
+        "process improvement",
+        "business requirements",
+        "kpi",
+        "dashboard",
+        "mis",
+        "erp",
+        "power bi"
+      ],
+      "first_seen": "2026-12-14",
+      "emailed": true
+    },
+    {
+      "url": "https://in.linkedin.com/jobs/view/senior-business-analyst-at-foundrings-llp-4501907033",
+      "title": "Senior Business Analyst",
+      "company": "Foundrings LLP",
+      "location": "Hyderabad, Telangana, India",
+      "source": "LinkedIn",
+      "posted": "2026-12-13",
+      "score": 100,
+      "experience_req": "3+ yrs",
+      "exp_years": 3,
+      "tier": "Other",
+      "target_priority": "",
+      "resume": "Business Transformation Manager (EY style)",
+      "resume_path": "resumes/Ajinkya_Kolhe_EY_Business_Transformation_Manager.pdf",
+      "matched": [
+        "business analyst",
+        "business analysis",
+        "digital transformation",
+        "transformation",
+        "process mapping",
+        "stakeholder management",
+        "business case",
+        "kpi"
+      ],
+      "first_seen": "2026-12-14"
+    },
+    {
+      "url": "https://in.linkedin.com/jobs/view/business-analyst-airport-operations-7-yrs%2B-gurgaon-bangalore-wfo-3-days-at-accedepro-private-limited-4499983275",
+      "title": "Business Analyst [Airport Operations] || 7 Yrs+ | Gurgaon | Bangalore | WFO 3 days |",
+      "company": "Accedepro Private Limited",
+      "location": "Gurugram, Haryana, India",
+      "source": "LinkedIn",
+      "posted": "2026-12-14",
+      "score": 100,
+      "experience_req": "5+ yrs",
+      "exp_years": 5,
+      "tier": "Other",
+      "target_priority": "",
+      "resume": "Business Analyst — general (IIM Visakhapatnam)",
+      "resume_path": "resumes/Ajinkya_Kolhe_IIM_Visakhapatnam_Resume.pdf",
+      "matched": [
+        "business analyst",
+        "business analysis",
+        "digital transformation",
+        "transformation",
+        "implementation",
+        "business requirements",
+        "stakeholder management",
+        "sop"
+      ],
+      "first_seen": "2026-12-14"
+    },
+    {
       "url": "https://in.linkedin.com/jobs/view/techno-functional-consultant-l3-at-wipro-4491206589",
       "title": "TECHNO FUNCTIONAL CONSULTANT L3",
       "company": "Wipro",
@@ -4468,6 +4547,33 @@
         "sap"
       ],
       "first_seen": "2026-12-12",
+      "emailed": true
+    },
+    {
+      "url": "https://in.linkedin.com/jobs/view/financial-planning-and-analysis-analyst-at-fincor-4500976031",
+      "title": "Financial Planning and Analysis Analyst",
+      "company": "Fincor",
+      "location": "Chandigarh, India",
+      "source": "LinkedIn",
+      "posted": "2026-12-14",
+      "score": 99,
+      "experience_req": "not stated",
+      "exp_years": null,
+      "tier": "Other",
+      "target_priority": "",
+      "resume": "Digital Transformation Officer (SCG style)",
+      "resume_path": "resumes/Ajinkya_Kolhe_SCG_Digital_Transformation_Officer.pdf",
+      "matched": [
+        "consulting",
+        "transformation",
+        "stakeholder management",
+        "kpi",
+        "dashboard",
+        "mis",
+        "management reporting",
+        "erp"
+      ],
+      "first_seen": "2026-12-14",
       "emailed": true
     },
     {
@@ -5561,6 +5667,33 @@
         "power bi"
       ],
       "first_seen": "2026-12-13",
+      "emailed": true
+    },
+    {
+      "url": "https://in.linkedin.com/jobs/view/business-analyst-at-infosys-4500949360",
+      "title": "Business Analyst",
+      "company": "Infosys",
+      "location": "Bengaluru East, Karnataka, India",
+      "source": "LinkedIn",
+      "posted": "2026-12-14",
+      "score": 95,
+      "experience_req": "not stated",
+      "exp_years": null,
+      "tier": "Premium",
+      "target_priority": "",
+      "resume": "Business Analyst — Change & Transformation (IBM style)",
+      "resume_path": "resumes/IBM_changetrans_Ajinkya_Kolhe_IIM_Visakhapatnam_Resume.pdf",
+      "matched": [
+        "business analyst",
+        "business analysis",
+        "consultant",
+        "consulting",
+        "digital transformation",
+        "transformation",
+        "erp",
+        "power bi"
+      ],
+      "first_seen": "2026-12-14",
       "emailed": true
     },
     {
@@ -8400,31 +8533,30 @@
       "emailed": true
     },
     {
-      "url": "https://in.linkedin.com/jobs/view/associate-consultant-business-consulting-risk-tmt-cns-risk-process-controls-mumbai-at-ey-4467826333",
-      "title": "Associate Consultant - Business Consulting Risk - TMT - CNS - Risk - Process & Controls - Mumbai",
-      "company": "EY",
-      "location": "Mumbai, Maharashtra, India",
+      "url": "https://in.linkedin.com/jobs/view/record-to-report-ops-senior-analyst-at-accenture-in-india-4501910622",
+      "title": "Record to Report Ops Senior Analyst",
+      "company": "Accenture in India",
+      "location": "Gurugram, Haryana, India",
       "source": "LinkedIn",
-      "posted": "2026-12-13",
+      "posted": "2026-12-14",
       "score": 89,
-      "experience_req": "2+ yrs",
-      "exp_years": 2,
+      "experience_req": "5+ yrs",
+      "exp_years": 5,
       "tier": "Premium",
       "target_priority": "High",
-      "resume": "Business Transformation Manager (EY style)",
-      "resume_path": "resumes/Ajinkya_Kolhe_EY_Business_Transformation_Manager.pdf",
+      "resume": "Business Analyst — Change & Transformation (IBM style)",
+      "resume_path": "resumes/IBM_changetrans_Ajinkya_Kolhe_IIM_Visakhapatnam_Resume.pdf",
       "matched": [
         "business analysis",
         "consultant",
         "consulting",
+        "transformation",
+        "process mapping",
         "implementation",
         "business requirements",
-        "erp",
-        "excel",
-        "data analysis"
+        "mis"
       ],
-      "first_seen": "2026-12-14",
-      "emailed": true
+      "first_seen": "2026-12-14"
     },
     {
       "url": "https://in.linkedin.com/jobs/view/forward-deployed-engineer-at-leucine-ai-for-pharma-4491064237",
@@ -10415,6 +10547,60 @@
       "emailed": true
     },
     {
+      "url": "https://in.linkedin.com/jobs/view/in-specialist-3-data-analyst-gcc-advisory-gurgaon-at-pwc-india-4491563538",
+      "title": "IN_Specialist 3_Data Analyst _GCC_ Advisory_ Gurgaon",
+      "company": "PwC India",
+      "location": "Gurugram, Haryana, India",
+      "source": "LinkedIn",
+      "posted": "2026-12-14",
+      "score": 85,
+      "experience_req": "not stated",
+      "exp_years": null,
+      "tier": "Premium",
+      "target_priority": "Medium",
+      "resume": "Solutions / Data Analyst (McKinsey AI Solutions style)",
+      "resume_path": "resumes/Ajinkya_Kolhe_McKinsey_AI_Solutions_Analyst.pdf",
+      "matched": [
+        "digital transformation",
+        "transformation",
+        "process improvement",
+        "business requirements",
+        "dashboard",
+        "erp",
+        "power bi",
+        "excel"
+      ],
+      "first_seen": "2026-12-14",
+      "emailed": true
+    },
+    {
+      "url": "https://in.linkedin.com/jobs/view/business-and-data-analyst-at-copeland-4499978254",
+      "title": "Business and Data Analyst",
+      "company": "Copeland",
+      "location": "Pune Division, Maharashtra, India",
+      "source": "LinkedIn",
+      "posted": "2026-12-14",
+      "score": 85,
+      "experience_req": "not stated",
+      "exp_years": null,
+      "tier": "Other",
+      "target_priority": "",
+      "resume": "Solutions / Data Analyst (McKinsey AI Solutions style)",
+      "resume_path": "resumes/Ajinkya_Kolhe_McKinsey_AI_Solutions_Analyst.pdf",
+      "matched": [
+        "process improvement",
+        "solution design",
+        "implementation",
+        "business requirements",
+        "kpi",
+        "dashboard",
+        "mis",
+        "power bi"
+      ],
+      "first_seen": "2026-12-14",
+      "emailed": true
+    },
+    {
       "url": "https://in.linkedin.com/jobs/view/principal-presales-sol-architect-applications-at-unisys-4468605971",
       "title": "Principal Presales Sol Architect - Applications",
       "company": "Unisys",
@@ -11993,7 +12179,7 @@
       "company": "IDFC FIRST Bank",
       "location": "Navi Mumbai, Maharashtra, India",
       "source": "LinkedIn",
-      "posted": "2026-11-22",
+      "posted": "2026-12-14",
       "score": 81,
       "experience_req": "not stated",
       "exp_years": null,
@@ -14265,6 +14451,33 @@
         "sql"
       ],
       "first_seen": "2026-12-13"
+    },
+    {
+      "url": "https://in.linkedin.com/jobs/view/usi-eh27-consulting-ft-bf-sap-papm-analyst-functional-transformation-at-deloitte-4424302104",
+      "title": "USI-EH27-Consulting-FT-BF-SAP PAPM-Analyst, Functional Transformation",
+      "company": "Deloitte",
+      "location": "Pune Division, Maharashtra, India",
+      "source": "LinkedIn",
+      "posted": "2026-12-14",
+      "score": 79,
+      "experience_req": "2+ yrs",
+      "exp_years": 2,
+      "tier": "Premium",
+      "target_priority": "High",
+      "resume": "Business Transformation Manager (EY style)",
+      "resume_path": "resumes/Ajinkya_Kolhe_EY_Business_Transformation_Manager.pdf",
+      "matched": [
+        "consultant",
+        "consulting",
+        "transformation",
+        "implementation",
+        "business requirements",
+        "management reporting",
+        "erp",
+        "sap"
+      ],
+      "first_seen": "2026-12-14",
+      "emailed": true
     },
     {
       "url": "https://in.linkedin.com/jobs/view/implementation-engineer-iii-at-opengov-inc-4481605408",
@@ -17623,6 +17836,33 @@
       "first_seen": "2026-12-13"
     },
     {
+      "url": "https://in.linkedin.com/jobs/view/senior-analyst-enterprise-saas-at-mercados-energy-markets-india-4499967349",
+      "title": "Senior Analyst - Enterprise SaaS",
+      "company": "Mercados Energy Markets India",
+      "location": "Lucknow, Uttar Pradesh, India",
+      "source": "LinkedIn",
+      "posted": "2026-12-14",
+      "score": 75,
+      "experience_req": "1+ yrs",
+      "exp_years": 1,
+      "tier": "Other",
+      "target_priority": "",
+      "resume": "Business Transformation Manager (EY style)",
+      "resume_path": "resumes/Ajinkya_Kolhe_EY_Business_Transformation_Manager.pdf",
+      "matched": [
+        "consulting",
+        "mis",
+        "erp",
+        "excel",
+        "python",
+        "data analysis",
+        "analytics",
+        "mba"
+      ],
+      "first_seen": "2026-12-14",
+      "emailed": true
+    },
+    {
       "url": "https://in.linkedin.com/jobs/view/senior-analyst-qualtrics-at-dentsu-4489553933",
       "title": "Senior Analyst - Qualtrics",
       "company": "dentsu",
@@ -20738,6 +20978,59 @@
       "first_seen": "2026-12-14"
     },
     {
+      "url": "https://in.linkedin.com/jobs/view/senior-consultant-sap-fico-at-business-core-solutions-4499953624",
+      "title": "Senior Consultant- SAP FICO",
+      "company": "Business Core Solutions",
+      "location": "Chennai, Tamil Nadu, India",
+      "source": "LinkedIn",
+      "posted": "2026-12-14",
+      "score": 71,
+      "experience_req": "4+ yrs",
+      "exp_years": 4,
+      "tier": "Other",
+      "target_priority": "",
+      "resume": "Business Transformation Manager (EY style)",
+      "resume_path": "resumes/Ajinkya_Kolhe_EY_Business_Transformation_Manager.pdf",
+      "matched": [
+        "consultant",
+        "consulting",
+        "solution design",
+        "stakeholder management",
+        "feasibility",
+        "sap",
+        "excel",
+        "data analysis"
+      ],
+      "first_seen": "2026-12-14"
+    },
+    {
+      "url": "https://in.linkedin.com/jobs/view/consultant-at-northern-trust-4499974156",
+      "title": "Consultant",
+      "company": "Northern Trust",
+      "location": "Bengaluru, Karnataka, India",
+      "source": "LinkedIn",
+      "posted": "2026-12-14",
+      "score": 71,
+      "experience_req": "not stated",
+      "exp_years": null,
+      "tier": "Other",
+      "target_priority": "",
+      "resume": "Business Analyst — Change & Transformation (IBM style)",
+      "resume_path": "resumes/IBM_changetrans_Ajinkya_Kolhe_IIM_Visakhapatnam_Resume.pdf",
+      "matched": [
+        "business analysis",
+        "consultant",
+        "workflow automation",
+        "implementation",
+        "requirements gathering",
+        "business requirements",
+        "sop",
+        "erp"
+      ],
+      "first_seen": "2026-12-14",
+      "emailed": true
+    },
+    {
       "url": "https://in.linkedin.com/jobs/view/microsoft-customer-engagement-supervisor-at-rsm-us-llp-4492173581",
       "title": "Microsoft Customer Engagement Supervisor",
       "company": "RSM US LLP",
@@ -21403,7 +21696,7 @@
       "company": "IDFC FIRST Bank",
       "location": "Navi Mumbai, Maharashtra, India",
       "source": "LinkedIn",
-      "posted": "2026-11-23",
+      "posted": "2026-12-14",
       "score": 69,
       "experience_req": "4+ yrs",
       "exp_years": 4,
@@ -22451,6 +22744,32 @@
       "first_seen": "2026-12-13"
     },
     {
+      "url": "https://in.linkedin.com/jobs/view/consultant-technical-transformation-fsm-at-deloitte-4500967971",
+      "title": "Consultant, Technical Transformation-FSM",
+      "company": "Deloitte",
+      "location": "Pune Division, Maharashtra, India",
+      "source": "LinkedIn",
+      "posted": "2026-12-14",
+      "score": 69,
+      "experience_req": "3+ yrs",
+      "exp_years": 3,
+      "tier": "Premium",
+      "target_priority": "High",
+      "resume": "Business Transformation Manager (EY style)",
+      "resume_path": "resumes/Ajinkya_Kolhe_EY_Business_Transformation_Manager.pdf",
+      "matched": [
+        "consultant",
+        "consulting",
+        "transformation",
+        "stakeholder management",
+        "erp",
+        "excel",
+        "analytics",
+        "stakeholder"
+      ],
+      "first_seen": "2026-12-14"
+    },
+    {
       "url": "https://in.linkedin.com/jobs/view/digital-staff-at-ey-4491406606",
       "title": "Digital-Staff",
       "company": "EY",
@@ -22932,7 +23251,7 @@
       "company": "Cornerstone OnDemand",
       "location": "Hyderabad, Telangana, India",
       "source": "LinkedIn",
-      "posted": "2026-11-22",
+      "posted": "2026-12-14",
       "score": 67,
       "experience_req": "3+ yrs",
       "exp_years": 3,
@@ -24145,6 +24464,33 @@
         "research"
       ],
       "first_seen": "2026-12-14"
+    },
+    {
+      "url": "https://in.linkedin.com/jobs/view/sap-scem-consultant-at-ntt-data-north-america-4450244779",
+      "title": "SAP SCEM Consultant",
+      "company": "NTT DATA North America",
+      "location": "Hyderabad, Telangana, India",
+      "source": "LinkedIn",
+      "posted": "2026-12-14",
+      "score": 67,
+      "experience_req": "not stated",
+      "exp_years": null,
+      "tier": "Other",
+      "target_priority": "",
+      "resume": "Digital Transformation Officer (SCG style)",
+      "resume_path": "resumes/Ajinkya_Kolhe_SCG_Digital_Transformation_Officer.pdf",
+      "matched": [
+        "consultant",
+        "consulting",
+        "solution design",
+        "implementation",
+        "dashboard",
+        "erp",
+        "sap",
+        "excel"
+      ],
+      "first_seen": "2026-12-14",
+      "emailed": true
     },
     {
       "url": "https://in.linkedin.com/jobs/view/implementation-engineer-iii-at-opengov-inc-4481607342",
@@ -30544,6 +30890,33 @@
       "first_seen": "2026-12-13"
     },
     {
+      "url": "https://in.linkedin.com/jobs/view/analytics-intelligence-senior-analyst-at-roche-4421868186",
+      "title": "Analytics & Intelligence - Senior Analyst",
+      "company": "Roche",
+      "location": "Chennai, Tamil Nadu, India",
+      "source": "LinkedIn",
+      "posted": "2026-12-13",
+      "score": 61,
+      "experience_req": "2+ yrs",
+      "exp_years": 2,
+      "tier": "Other",
+      "target_priority": "",
+      "resume": "Business Transformation Manager (EY style)",
+      "resume_path": "resumes/Ajinkya_Kolhe_EY_Business_Transformation_Manager.pdf",
+      "matched": [
+        "consulting",
+        "erp",
+        "excel",
+        "sql",
+        "python",
+        "analytics",
+        "stakeholder",
+        "presentation"
+      ],
+      "first_seen": "2026-12-14",
+      "emailed": true
+    },
+    {
       "url": "https://in.linkedin.com/jobs/view/young-apprentice-c00-gurugram-at-citi-4489831501",
       "title": "Young Apprentice - C00 - Gurugram",
       "company": "Citi",
@@ -32778,6 +33151,32 @@
         "presentation",
         "research",
         "strategy"
+      ],
+      "first_seen": "2026-12-14"
+    },
+    {
+      "url": "https://in.linkedin.com/jobs/view/senior-specialist-at-bristlecone-4501966292",
+      "title": "Senior Specialist",
+      "company": "Bristlecone",
+      "location": "Pune Division, Maharashtra, India",
+      "source": "LinkedIn",
+      "posted": "2026-12-14",
+      "score": 59,
+      "experience_req": "5+ yrs",
+      "exp_years": 5,
+      "tier": "Other",
+      "target_priority": "",
+      "resume": "Digital Transformation Officer (SCG style)",
+      "resume_path": "resumes/Ajinkya_Kolhe_SCG_Digital_Transformation_Officer.pdf",
+      "matched": [
+        "consultant",
+        "transformation",
+        "implementation",
+        "business requirements",
+        "sap",
+        "excel",
+        "sql",
+        "stakeholder"
       ],
       "first_seen": "2026-12-14"
     },
@@ -35580,6 +35979,32 @@
       "emailed": true
     },
     {
+      "url": "https://in.linkedin.com/jobs/view/senior-solutions-architect-at-mongodb-4501969273",
+      "title": "Senior Solutions Architect",
+      "company": "MongoDB",
+      "location": "Mumbai, Maharashtra, India",
+      "source": "LinkedIn",
+      "posted": "2026-12-14",
+      "score": 55,
+      "experience_req": "3+ yrs",
+      "exp_years": 3,
+      "tier": "Other",
+      "target_priority": "",
+      "resume": "Business Transformation Manager (EY style)",
+      "resume_path": "resumes/Ajinkya_Kolhe_EY_Business_Transformation_Manager.pdf",
+      "matched": [
+        "consulting",
+        "mis",
+        "erp",
+        "excel",
+        "sql",
+        "python",
+        "mba",
+        "stakeholder"
+      ],
+      "first_seen": "2026-12-14"
+    },
+    {
       "url": "https://in.linkedin.com/jobs/view/erp-next-functional-implementation-expert-at-krwizard-4489876208",
       "title": "ERP Next Functional & Implementation Expert",
       "company": "Krwizard",
@@ -37999,6 +38424,79 @@
         "ai"
       ],
       "first_seen": "2026-12-13"
+    },
+    {
+      "url": "https://in.linkedin.com/jobs/view/associate-analyst-supply-chain-planning-at-foundrings-llp-4501902153",
+      "title": "Associate Analyst, Supply Chain Planning",
+      "company": "Foundrings LLP",
+      "location": "Gandhinagar, Gujarat, India",
+      "source": "LinkedIn",
+      "posted": "2026-12-13",
+      "score": 53,
+      "experience_req": "0+ yrs",
+      "exp_years": 0,
+      "tier": "Other",
+      "target_priority": "",
+      "resume": "Business Transformation Manager (EY style)",
+      "resume_path": "resumes/Ajinkya_Kolhe_EY_Business_Transformation_Manager.pdf",
+      "matched": [
+        "excel",
+        "sql",
+        "python",
+        "analytics",
+        "mba",
+        "cross functional",
+        "presentation",
+        "research"
+      ],
+      "first_seen": "2026-12-14",
+      "emailed": true
+    },
+    {
+      "url": "https://in.linkedin.com/jobs/view/business-analyst-%E2%80%93-veeva-vault-at-talentgigs-4500968440",
+      "title": "Business Analyst – Veeva Vault",
+      "company": "Talentgigs",
+      "location": "Hyderabad, Telangana, India",
+      "source": "LinkedIn",
+      "posted": "2026-12-14",
+      "score": 53,
+      "experience_req": "5+ yrs",
+      "exp_years": 5,
+      "tier": "Other",
+      "target_priority": "",
+      "resume": "Business Analyst — Change & Transformation (IBM style)",
+      "resume_path": "resumes/IBM_changetrans_Ajinkya_Kolhe_IIM_Visakhapatnam_Resume.pdf",
+      "matched": [
+        "business analyst",
+        "implementation",
+        "requirements gathering",
+        "business requirements",
+        "stakeholder",
+        "ai"
+      ],
+      "first_seen": "2026-12-14"
+    },
+    {
+      "url": "https://in.linkedin.com/jobs/view/analyst-sr-business-sap-functional-consultant-otc-at-behr-paint-company-4501948946",
+      "title": "Analyst, Sr Business (SAP Functional Consultant-OTC)",
+      "company": "Behr Paint Company",
+      "location": "Pune Division, Maharashtra, India",
+      "source": "LinkedIn",
+      "posted": "2026-12-14",
+      "score": 53,
+      "experience_req": "not stated",
+      "exp_years": null,
+      "tier": "Other",
+      "target_priority": "",
+      "resume": "Digital Transformation Officer (SCG style)",
+      "resume_path": "resumes/Ajinkya_Kolhe_SCG_Digital_Transformation_Officer.pdf",
+      "matched": [
+        "consultant",
+        "functional consultant",
+        "sap"
+      ],
+      "first_seen": "2026-12-14",
+      "emailed": true
     },
     {
       "url": "https://in.linkedin.com/jobs/view/ent-and-bus-app-prin-cnslt-at-ntt-data-north-america-4483135574",
@@ -41065,6 +41563,30 @@
       "first_seen": "2026-12-14"
     },
     {
+      "url": "https://in.linkedin.com/jobs/view/salesforce-business-analyst-at-maxval-group-inc-4501939110",
+      "title": "Salesforce Business Analyst",
+      "company": "MaxVal Group, Inc.",
+      "location": "Bengaluru, Karnataka, India",
+      "source": "LinkedIn",
+      "posted": "2026-12-14",
+      "score": 49,
+      "experience_req": "4+ yrs",
+      "exp_years": 4,
+      "tier": "Other",
+      "target_priority": "",
+      "resume": "Business Analyst — general (IIM Visakhapatnam)",
+      "resume_path": "resumes/Ajinkya_Kolhe_IIM_Visakhapatnam_Resume.pdf",
+      "matched": [
+        "business analyst",
+        "implementation",
+        "business requirements",
+        "mba",
+        "stakeholder",
+        "ai"
+      ],
+      "first_seen": "2026-12-14"
+    },
+    {
       "url": "https://in.linkedin.com/jobs/view/solutions-architect-conglomerates-ags-apj-india-sa-conglomerates-at-amazon-web-services-aws-4455941035",
       "title": "Solutions Architect, Conglomerates, AGS-APJ-India-SA-Conglomerates",
       "company": "Amazon Web Services (AWS)",
@@ -41222,7 +41744,7 @@
       "company": "PwC India",
       "location": "Kolkata, West Bengal, India",
       "source": "LinkedIn",
-      "posted": "2026-11-23",
+      "posted": "2026-12-14",
       "score": 47,
       "experience_req": "not stated",
       "exp_years": null,
@@ -42930,6 +43452,31 @@
         "ai"
       ],
       "first_seen": "2026-12-10",
+      "emailed": true
+    },
+    {
+      "url": "https://in.linkedin.com/jobs/view/package-consultant-sap-hana-fin-co-at-ibm-4499962674",
+      "title": "Package Consultant-SAP HANA FIN CO",
+      "company": "IBM",
+      "location": "Greater Kolkata Area",
+      "source": "LinkedIn",
+      "posted": "2026-12-14",
+      "score": 47,
+      "experience_req": "not stated",
+      "exp_years": null,
+      "tier": "Premium",
+      "target_priority": "High",
+      "resume": "Business Analyst — Change & Transformation (IBM style)",
+      "resume_path": "resumes/IBM_changetrans_Ajinkya_Kolhe_IIM_Visakhapatnam_Resume.pdf",
+      "matched": [
+        "consultant",
+        "consulting",
+        "implementation",
+        "business requirements",
+        "sap",
+        "ai"
+      ],
+      "first_seen": "2026-12-14",
       "emailed": true
     },
     {
@@ -44863,6 +45410,32 @@
       "first_seen": "2026-11-30"
     },
     {
+      "url": "https://in.linkedin.com/jobs/view/presales-engineer-at-ccts-global-4500986374",
+      "title": "Presales Engineer",
+      "company": "CCTS Global",
+      "location": "Thiruvananthapuram, Kerala, India",
+      "source": "LinkedIn",
+      "posted": "2026-12-14",
+      "score": 44,
+      "experience_req": "3+ yrs",
+      "exp_years": 3,
+      "tier": "Other",
+      "target_priority": "",
+      "resume": "Digital Transformation Officer (SCG style)",
+      "resume_path": "resumes/Ajinkya_Kolhe_SCG_Digital_Transformation_Officer.pdf",
+      "matched": [
+        "consulting",
+        "digital transformation",
+        "transformation",
+        "solution design",
+        "implementation",
+        "erp",
+        "stakeholder",
+        "presentation"
+      ],
+      "first_seen": "2026-12-14"
+    },
+    {
       "url": "https://in.linkedin.com/jobs/view/sap-gts-functional-consultant-at-archlynk-4439989212",
       "title": "SAP GTS Functional Consultant",
       "company": "ArchLynk",
@@ -45806,7 +46379,7 @@
       "company": "IBM",
       "location": "Greater Kolkata Area",
       "source": "LinkedIn",
-      "posted": "2026-11-21",
+      "posted": "2026-12-13",
       "score": 43,
       "experience_req": "not stated",
       "exp_years": null,
@@ -47649,7 +48222,7 @@
       "company": "Webologix Ltd/ INC",
       "location": "Bengaluru, Karnataka, India",
       "source": "LinkedIn",
-      "posted": "2026-12-11",
+      "posted": "2026-12-14",
       "score": 43,
       "experience_req": "not stated",
       "exp_years": null,
@@ -47749,6 +48322,55 @@
         "consultant",
         "digital transformation",
         "transformation"
+      ],
+      "first_seen": "2026-12-14",
+      "emailed": true
+    },
+    {
+      "url": "https://in.linkedin.com/jobs/view/security-analyst-risk-management-at-gartner-4500986150",
+      "title": "Security Analyst - Risk management",
+      "company": "Gartner",
+      "location": "Gurgaon, Haryana, India",
+      "source": "LinkedIn",
+      "posted": "2026-12-14",
+      "score": 43,
+      "experience_req": "2+ yrs",
+      "exp_years": 2,
+      "tier": "Other",
+      "target_priority": "Medium",
+      "resume": "Business Transformation Manager (EY style)",
+      "resume_path": "resumes/Ajinkya_Kolhe_EY_Business_Transformation_Manager.pdf",
+      "matched": [
+        "consulting",
+        "mis",
+        "erp",
+        "cross functional",
+        "research",
+        "operations",
+        "automation",
+        "ai"
+      ],
+      "first_seen": "2026-12-14",
+      "emailed": true
+    },
+    {
+      "url": "https://in.linkedin.com/jobs/view/sap-scm-functional-consultant-at-zensar-technologies-4500961464",
+      "title": "SAP SCM Functional Consultant",
+      "company": "Zensar Technologies",
+      "location": "Hyderabad, Telangana, India",
+      "source": "LinkedIn",
+      "posted": "2026-12-14",
+      "score": 43,
+      "experience_req": "not stated",
+      "exp_years": null,
+      "tier": "Other",
+      "target_priority": "",
+      "resume": "Digital Transformation Officer (SCG style)",
+      "resume_path": "resumes/Ajinkya_Kolhe_SCG_Digital_Transformation_Officer.pdf",
+      "matched": [
+        "consultant",
+        "functional consultant",
+        "sap"
       ],
       "first_seen": "2026-12-14",
       "emailed": true
@@ -47940,6 +48562,29 @@
         "automation"
       ],
       "first_seen": "2026-12-08",
+      "emailed": true
+    },
+    {
+      "url": "https://in.linkedin.com/jobs/view/associate-consultant-business-consulting-risk-tmt-cns-risk-process-controls-mumbai-at-ey-4467826333",
+      "title": "Associate Consultant - Business Consulting Risk - TMT - CNS - Risk - Process & Controls - Mumbai",
+      "company": "EY",
+      "location": "Mumbai, Maharashtra, India",
+      "source": "LinkedIn",
+      "posted": "2026-12-13",
+      "score": 41,
+      "experience_req": "not stated",
+      "exp_years": null,
+      "tier": "Premium",
+      "target_priority": "High",
+      "resume": "Business Transformation Manager (EY style)",
+      "resume_path": "resumes/Ajinkya_Kolhe_EY_Business_Transformation_Manager.pdf",
+      "matched": [
+        "consultant",
+        "consulting",
+        "mba",
+        "ai"
+      ],
+      "first_seen": "2026-12-14",
       "emailed": true
     },
     {
@@ -48328,7 +48973,7 @@
       "company": "PwC India",
       "location": "Bengaluru, Karnataka, India",
       "source": "LinkedIn",
-      "posted": "2026-11-23",
+      "posted": "2026-12-14",
       "score": 41,
       "experience_req": "not stated",
       "exp_years": null,
@@ -49752,6 +50397,58 @@
       ],
       "first_seen": "2026-12-14",
       "emailed": true
+    },
+    {
+      "url": "https://in.linkedin.com/jobs/view/associate-enr-capital-projects-at-bain-company-4492425591",
+      "title": "Associate - ENR (Capital Projects)",
+      "company": "Bain & Company",
+      "location": "Gurugram, Haryana, India",
+      "source": "LinkedIn",
+      "posted": "2026-12-14",
+      "score": 41,
+      "experience_req": "1+ yrs",
+      "exp_years": 1,
+      "tier": "Premium",
+      "target_priority": "High",
+      "resume": "Business Transformation Manager (EY style)",
+      "resume_path": "resumes/Ajinkya_Kolhe_EY_Business_Transformation_Manager.pdf",
+      "matched": [
+        "consulting",
+        "erp",
+        "excel",
+        "analytics",
+        "mba",
+        "leadership",
+        "research",
+        "strategy"
+      ],
+      "first_seen": "2026-12-14",
+      "emailed": true
+    },
+    {
+      "url": "https://in.linkedin.com/jobs/view/consultant-lead-consultant-%E2%80%93-presales-client-solutions-at-flexiple-4501978184",
+      "title": "Consultant / Lead Consultant – Presales & Client Solutions",
+      "company": "Flexiple",
+      "location": "India",
+      "source": "LinkedIn",
+      "posted": "2026-12-14",
+      "score": 41,
+      "experience_req": "4+ yrs",
+      "exp_years": 4,
+      "tier": "Other",
+      "target_priority": "",
+      "resume": "Digital Transformation Officer (SCG style)",
+      "resume_path": "resumes/Ajinkya_Kolhe_SCG_Digital_Transformation_Officer.pdf",
+      "matched": [
+        "consultant",
+        "consulting",
+        "erp",
+        "mba",
+        "stakeholder",
+        "roadmap",
+        "ai"
+      ],
+      "first_seen": "2026-12-14"
     },
     {
       "url": "https://in.linkedin.com/jobs/view/platform-customer-engineer-manufacturing-and-conglomerates-at-google-4483636067",
@@ -51930,6 +52627,77 @@
       ],
       "first_seen": "2026-12-14",
       "emailed": true
+    },
+    {
+      "url": "https://in.linkedin.com/jobs/view/usi-eh27-consulting-ft-bf-sap-papm-consultant-functional-transformation-at-deloitte-4424288942",
+      "title": "USI-EH27-Consulting-FT-BF-SAP PAPM-Consultant, Functional Transformation",
+      "company": "Deloitte",
+      "location": "Pune Division, Maharashtra, India",
+      "source": "LinkedIn",
+      "posted": "2026-12-14",
+      "score": 39,
+      "experience_req": "not stated",
+      "exp_years": null,
+      "tier": "Premium",
+      "target_priority": "High",
+      "resume": "Business Transformation Manager (EY style)",
+      "resume_path": "resumes/Ajinkya_Kolhe_EY_Business_Transformation_Manager.pdf",
+      "matched": [
+        "consultant",
+        "consulting",
+        "transformation",
+        "sap"
+      ],
+      "first_seen": "2026-12-14",
+      "emailed": true
+    },
+    {
+      "url": "https://in.linkedin.com/jobs/view/senior-associate-at-aurtus-consulting-llp-4492699616",
+      "title": "Senior Associate",
+      "company": "Aurtus Consulting LLP",
+      "location": "Ahmedabad, Gujarat, India",
+      "source": "LinkedIn",
+      "posted": "2026-12-14",
+      "score": 39,
+      "experience_req": "0+ yrs",
+      "exp_years": 0,
+      "tier": "Other",
+      "target_priority": "",
+      "resume": "Business Transformation Manager (EY style)",
+      "resume_path": "resumes/Ajinkya_Kolhe_EY_Business_Transformation_Manager.pdf",
+      "matched": [
+        "consulting",
+        "implementation",
+        "mis",
+        "excel",
+        "mba",
+        "presentation",
+        "research",
+        "ai"
+      ],
+      "first_seen": "2026-12-14",
+      "emailed": true
+    },
+    {
+      "url": "https://in.linkedin.com/jobs/view/business-analyst-refinery-oil-gas-6%2B-yrs-bengaluru-at-innova-esi-4501924350",
+      "title": "Business Analyst || Refinery, Oil & Gas || 6+ Yrs || Bengaluru",
+      "company": "Innova ESI",
+      "location": "Bengaluru, Karnataka, India",
+      "source": "LinkedIn",
+      "posted": "2026-12-14",
+      "score": 39,
+      "experience_req": "5+ yrs",
+      "exp_years": 5,
+      "tier": "Other",
+      "target_priority": "",
+      "resume": "Business Analyst — Change & Transformation (IBM style)",
+      "resume_path": "resumes/IBM_changetrans_Ajinkya_Kolhe_IIM_Visakhapatnam_Resume.pdf",
+      "matched": [
+        "business analyst",
+        "business analysis",
+        "ai"
+      ],
+      "first_seen": "2026-12-14"
     },
     {
       "url": "https://in.linkedin.com/jobs/view/solution-advisor-at-bluecopa-4494101281",
@@ -59183,6 +59951,132 @@
       "experience_req": "not stated",
       "exp_years": null,
       "tier": "Premium",
+      "target_priority": "",
+      "resume": "Business Analyst — general (IIM Visakhapatnam)",
+      "resume_path": "resumes/Ajinkya_Kolhe_IIM_Visakhapatnam_Resume.pdf",
+      "matched": [
+        "consultant",
+        "functional consultant"
+      ],
+      "first_seen": "2026-12-14",
+      "emailed": true
+    },
+    {
+      "url": "https://in.linkedin.com/jobs/view/oracle-hrms-payroll-functional-consultant-at-oracle-4499977526",
+      "title": "Oracle HRMS Payroll Functional Consultant",
+      "company": "Oracle",
+      "location": "Greater Kolkata Area",
+      "source": "LinkedIn",
+      "posted": "2026-12-14",
+      "score": 37,
+      "experience_req": "not stated",
+      "exp_years": null,
+      "tier": "Premium",
+      "target_priority": "",
+      "resume": "Business Analyst — general (IIM Visakhapatnam)",
+      "resume_path": "resumes/Ajinkya_Kolhe_IIM_Visakhapatnam_Resume.pdf",
+      "matched": [
+        "consultant",
+        "functional consultant"
+      ],
+      "first_seen": "2026-12-14",
+      "emailed": true
+    },
+    {
+      "url": "https://in.linkedin.com/jobs/view/oracle-hrms-payroll-functional-consultant-at-oracle-4499983102",
+      "title": "Oracle HRMS Payroll Functional Consultant",
+      "company": "Oracle",
+      "location": "Chennai, Tamil Nadu, India",
+      "source": "LinkedIn",
+      "posted": "2026-12-14",
+      "score": 37,
+      "experience_req": "not stated",
+      "exp_years": null,
+      "tier": "Premium",
+      "target_priority": "",
+      "resume": "Business Analyst — general (IIM Visakhapatnam)",
+      "resume_path": "resumes/Ajinkya_Kolhe_IIM_Visakhapatnam_Resume.pdf",
+      "matched": [
+        "consultant",
+        "functional consultant"
+      ],
+      "first_seen": "2026-12-14",
+      "emailed": true
+    },
+    {
+      "url": "https://in.linkedin.com/jobs/view/techno-functional-consultant-l2-at-wipro-4501799646",
+      "title": "TECHNO FUNCTIONAL CONSULTANT L2",
+      "company": "Wipro",
+      "location": "Hyderabad, Telangana, India",
+      "source": "LinkedIn",
+      "posted": "2026-12-14",
+      "score": 37,
+      "experience_req": "not stated",
+      "exp_years": null,
+      "tier": "Premium",
+      "target_priority": "",
+      "resume": "Business Analyst — general (IIM Visakhapatnam)",
+      "resume_path": "resumes/Ajinkya_Kolhe_IIM_Visakhapatnam_Resume.pdf",
+      "matched": [
+        "consultant",
+        "functional consultant"
+      ],
+      "first_seen": "2026-12-14",
+      "emailed": true
+    },
+    {
+      "url": "https://in.linkedin.com/jobs/view/business-analyst-erp-solutions-at-somnetics-som-imaging-informatics-pvt-ltd-4497931830",
+      "title": "Business Analyst - ERP Solutions",
+      "company": "Somnetics (Som Imaging Informatics Pvt. Ltd.)",
+      "location": "Greater Kolkata Area",
+      "source": "LinkedIn",
+      "posted": "2026-12-14",
+      "score": 37,
+      "experience_req": "not stated",
+      "exp_years": null,
+      "tier": "Other",
+      "target_priority": "",
+      "resume": "Digital Transformation Officer (SCG style)",
+      "resume_path": "resumes/Ajinkya_Kolhe_SCG_Digital_Transformation_Officer.pdf",
+      "matched": [
+        "business analyst",
+        "erp"
+      ],
+      "first_seen": "2026-12-14",
+      "emailed": true
+    },
+    {
+      "url": "https://in.linkedin.com/jobs/view/oracle-cloud-financial-functional-consultant-at-datavail-4500964582",
+      "title": "Oracle Cloud Financial Functional Consultant",
+      "company": "Datavail",
+      "location": "Hyderabad, Telangana, India",
+      "source": "LinkedIn",
+      "posted": "2026-12-14",
+      "score": 37,
+      "experience_req": "not stated",
+      "exp_years": null,
+      "tier": "Other",
+      "target_priority": "",
+      "resume": "Business Analyst — general (IIM Visakhapatnam)",
+      "resume_path": "resumes/Ajinkya_Kolhe_IIM_Visakhapatnam_Resume.pdf",
+      "matched": [
+        "consultant",
+        "functional consultant"
+      ],
+      "first_seen": "2026-12-14",
+      "emailed": true
+    },
+    {
+      "url": "https://in.linkedin.com/jobs/view/oracle-fusion-finance-functional-consultant-at-hiresquad-resources-4499983356",
+      "title": "Oracle Fusion Finance Functional Consultant",
+      "company": "Hiresquad Resources",
+      "location": "Bengaluru, Karnataka, India",
+      "source": "LinkedIn",
+      "posted": "2026-12-14",
+      "score": 37,
+      "experience_req": "not stated",
+      "exp_years": null,
+      "tier": "Other",
       "target_priority": "",
       "resume": "Business Analyst — general (IIM Visakhapatnam)",
       "resume_path": "resumes/Ajinkya_Kolhe_IIM_Visakhapatnam_Resume.pdf",
